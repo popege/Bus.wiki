@@ -2,6 +2,8 @@ To Create the LED dance floor, we need to have 9 units in a three by three grid.
 
 This image lays out the design of each individual block, and the topology that will connect them together:
 
+![](https://github.com/popege/Bus/blob/master/UNADJUSTEDNONRAW_thumb_5b7.jpg?raw=true)
+
 
 
 
