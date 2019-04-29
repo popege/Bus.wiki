@@ -20,6 +20,20 @@ Because SPI protocol is a synchronous data bus, it will use too separate lines: 
 
 **Time to communicate the entire picture?**
 
+Sample DE2 - 115 FPGA data rate = 10Mb per second
+Total bits = 243
+
+243 bits / 10 Mbits/second = 24.3 Microseconds
+
+**Cost**
+
+FPGA:  $30 - $50
+Shift Registers(9):  $4.50
+Wiring: $5
+LEDs: $6
+
+
+
 
 
 
